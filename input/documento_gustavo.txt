@@ -1,0 +1,7 @@
+Declaração de Gustavo
+=====================
+Eu, Gustavo, declaro que este documento é verdadeiro e autêntico.
+Este arquivo foi assinado digitalmente com minha chave RSA privada.
+Qualquer alteração neste texto invalidará a assinatura.
+
+Data: 2025 — FURB — Segurança da Informação
